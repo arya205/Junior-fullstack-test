@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* --- SETUP BRANDING & TEMA DI SINI --- */
+@theme {
+  /* 1. Definisi Warna Branding */
+  --color-umkm-primary: #1ABC9C;   /* Toska */
+  --color-umkm-secondary: #F1C40F; /* Kuning */
+  --color-umkm-dark: #2C3E50;      /* Abu Gelap */
+
+  /* 2. Definisi Font */
+  --font-poppins: 'Poppins', sans-serif;
+
+  /* 3. Animasi Custom */
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+  --animate-bounce-slow: bounce 3s infinite;
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* --- Import Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- Utilities Tambahan --- */
+/* Agar scroll smooth saat klik link navigasi */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-poppins);
+}
